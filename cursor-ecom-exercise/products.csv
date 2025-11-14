@@ -1,0 +1,201 @@
+product_id,name,category_id,price,stock
+1,Deluxe Planter,10,12.56,485
+2,Eco Moisturizer,4,541.46,250
+3,Classic Gourmet Coffee,9,359.69,364
+4,Lite Headphones,8,74.32,113
+5,Classic Cricket Bat,7,499.65,188
+6,Urban Planter,8,261.1,381
+7,Compact Notebook,9,528.63,138
+8,Deluxe Moisturizer,5,94.89,98
+9,Eco Gourmet Coffee,6,404.22,390
+10,Smart Moisturizer,12,166.21,247
+11,Vintage Planter,5,449.61,51
+12,Deluxe Moisturizer,4,273.86,154
+13,Urban Sneakers,1,209.36,498
+14,Urban Cricket Bat,1,524.58,64
+15,Lite Mixer,11,655.18,293
+16,Lite Car Vacuum,5,333.15,94
+17,Deluxe Car Vacuum,1,89.99,33
+18,Lite Mixer,7,434.88,351
+19,Smart Sneakers,1,609.3,485
+20,Eco Moisturizer,5,93.25,391
+21,Vintage Desk Lamp,7,594.1,115
+22,Pro Car Vacuum,9,681.84,152
+23,Pro Cricket Bat,10,428.63,30
+24,Eco Moisturizer,10,471.01,135
+25,Eco Sneakers,11,183.7,282
+26,Smart Headphones,2,309.35,352
+27,Lite Cricket Bat,10,29.32,147
+28,Deluxe Gourmet Coffee,12,645.41,36
+29,Classic Cricket Bat,11,591.93,320
+30,Classic Action Figure,10,90.51,115
+31,Smart Cricket Bat,11,620.84,36
+32,Smart Cricket Bat,1,448.31,422
+33,Deluxe Car Vacuum,10,97.64,352
+34,Pro Cricket Bat,5,377.85,252
+35,Eco Desk Lamp,8,34.7,221
+36,Compact Desk Lamp,12,191.52,46
+37,Vintage Desk Lamp,4,713.34,391
+38,Deluxe Desk Lamp,11,34.97,387
+39,Lite Planter,3,490.37,469
+40,Smart Desk Lamp,5,329.73,416
+41,Eco Car Vacuum,8,264.23,170
+42,Eco Sneakers,6,250.7,355
+43,Deluxe Yoga Mat,8,709.17,416
+44,Premium Car Vacuum,9,70.6,129
+45,Eco Action Figure,6,649.36,422
+46,Urban Car Vacuum,1,312.87,96
+47,Compact Desk Lamp,9,568.55,320
+48,Premium Moisturizer,8,203.96,67
+49,Lite Gourmet Coffee,5,366.11,14
+50,Vintage Moisturizer,11,533.79,159
+51,Premium Planter,9,308.95,115
+52,Lite Mixer,2,487.54,78
+53,Deluxe Planter,8,530.53,212
+54,Lite Moisturizer,8,345.31,74
+55,Classic Desk Lamp,7,383.64,450
+56,Eco Cricket Bat,3,580.64,437
+57,Compact Planter,7,204.04,1
+58,Deluxe Desk Lamp,5,437.04,337
+59,Smart Car Vacuum,8,406.24,176
+60,Urban Planter,6,286.02,477
+61,Classic Gourmet Coffee,6,182.91,196
+62,Pro Headphones,4,242.04,242
+63,Pro Action Figure,12,741.37,405
+64,Smart Car Vacuum,11,723.79,64
+65,Vintage Notebook,9,652.93,447
+66,Eco Planter,8,683.28,7
+67,Smart Action Figure,12,653.85,496
+68,Eco Car Vacuum,3,587.24,135
+69,Vintage Gourmet Coffee,6,301.13,41
+70,Urban Action Figure,6,715.83,320
+71,Lite Planter,12,31.74,35
+72,Deluxe Moisturizer,4,561.34,222
+73,Eco Car Vacuum,2,128.94,153
+74,Premium Notebook,1,598.13,150
+75,Compact Action Figure,6,113.45,271
+76,Vintage Yoga Mat,7,595.43,87
+77,Eco Desk Lamp,3,653.78,317
+78,Classic Car Vacuum,11,685.06,73
+79,Lite Yoga Mat,4,194.21,130
+80,Premium Car Vacuum,11,676.4,346
+81,Smart Mixer,9,334.09,176
+82,Deluxe Yoga Mat,10,721.71,353
+83,Lite Cricket Bat,5,153.42,196
+84,Eco Moisturizer,8,289.12,183
+85,Deluxe Gourmet Coffee,10,224.95,500
+86,Pro Cricket Bat,11,11.03,442
+87,Premium Desk Lamp,11,560.15,426
+88,Classic Desk Lamp,5,602.44,112
+89,Classic Desk Lamp,11,191.72,386
+90,Smart Yoga Mat,12,77.39,321
+91,Premium Cricket Bat,11,592.51,17
+92,Compact Gourmet Coffee,10,102.9,465
+93,Compact Gourmet Coffee,5,314.55,102
+94,Urban Notebook,3,400.49,467
+95,Smart Cricket Bat,5,685.97,483
+96,Deluxe Gourmet Coffee,8,653.45,411
+97,Lite Mixer,2,109.86,494
+98,Pro Planter,4,277.5,404
+99,Premium Cricket Bat,7,404.75,232
+100,Deluxe Desk Lamp,6,288.86,326
+101,Eco Yoga Mat,6,179.2,12
+102,Urban Notebook,10,686.87,113
+103,Eco Yoga Mat,11,618.77,465
+104,Deluxe Yoga Mat,12,309.18,71
+105,Premium Cricket Bat,1,746.97,59
+106,Classic Planter,2,106.07,232
+107,Urban Action Figure,6,442.57,372
+108,Pro Yoga Mat,3,78.77,250
+109,Pro Cricket Bat,10,29.37,189
+110,Lite Car Vacuum,4,713.16,437
+111,Eco Yoga Mat,6,278.66,461
+112,Compact Headphones,11,301.61,97
+113,Lite Mixer,2,498.76,328
+114,Vintage Headphones,11,42.68,170
+115,Smart Desk Lamp,4,157.88,424
+116,Classic Desk Lamp,9,165.88,445
+117,Compact Sneakers,4,592.54,305
+118,Deluxe Sneakers,1,740.71,276
+119,Smart Mixer,5,497.49,13
+120,Premium Notebook,3,593.54,121
+121,Compact Headphones,10,134.81,26
+122,Pro Planter,3,89.67,32
+123,Lite Notebook,8,387.36,55
+124,Urban Moisturizer,8,709.33,22
+125,Urban Cricket Bat,12,346.24,493
+126,Premium Car Vacuum,1,636.24,218
+127,Eco Car Vacuum,11,535.74,227
+128,Eco Notebook,2,458.18,33
+129,Deluxe Desk Lamp,3,476.64,280
+130,Compact Action Figure,12,746.0,271
+131,Lite Planter,5,456.04,50
+132,Eco Yoga Mat,12,489.93,393
+133,Classic Action Figure,9,341.41,116
+134,Compact Car Vacuum,7,302.05,373
+135,Compact Action Figure,2,237.83,130
+136,Smart Yoga Mat,6,692.62,34
+137,Eco Mixer,2,326.75,381
+138,Compact Sneakers,12,419.5,300
+139,Urban Notebook,9,504.16,210
+140,Pro Gourmet Coffee,6,43.33,147
+141,Deluxe Notebook,10,82.18,259
+142,Smart Yoga Mat,4,364.23,433
+143,Compact Planter,2,278.83,390
+144,Vintage Moisturizer,5,606.38,432
+145,Vintage Desk Lamp,9,507.86,285
+146,Vintage Yoga Mat,1,622.95,136
+147,Smart Cricket Bat,1,528.51,158
+148,Compact Headphones,6,140.15,73
+149,Pro Mixer,10,110.7,324
+150,Eco Gourmet Coffee,1,400.21,192
+151,Lite Notebook,7,122.27,159
+152,Compact Desk Lamp,12,449.19,452
+153,Smart Sneakers,1,567.05,25
+154,Eco Cricket Bat,11,335.12,217
+155,Vintage Car Vacuum,8,313.57,110
+156,Eco Notebook,9,325.29,145
+157,Vintage Car Vacuum,11,397.57,157
+158,Classic Action Figure,1,738.41,28
+159,Classic Cricket Bat,1,709.27,392
+160,Deluxe Cricket Bat,3,249.45,3
+161,Pro Sneakers,8,101.24,272
+162,Classic Planter,12,421.25,342
+163,Eco Action Figure,6,647.01,21
+164,Premium Car Vacuum,7,691.27,441
+165,Vintage Action Figure,6,432.18,363
+166,Pro Cricket Bat,11,90.8,10
+167,Smart Desk Lamp,6,347.77,353
+168,Eco Action Figure,6,634.14,124
+169,Vintage Action Figure,7,395.35,202
+170,Compact Moisturizer,5,253.14,86
+171,Urban Yoga Mat,2,89.95,261
+172,Compact Notebook,4,546.9,419
+173,Smart Moisturizer,11,81.59,131
+174,Smart Desk Lamp,4,118.89,388
+175,Eco Sneakers,11,713.71,321
+176,Lite Desk Lamp,8,571.11,229
+177,Vintage Yoga Mat,11,478.3,319
+178,Compact Sneakers,6,332.62,240
+179,Deluxe Cricket Bat,8,445.61,180
+180,Eco Cricket Bat,9,349.0,19
+181,Compact Cricket Bat,1,62.16,442
+182,Vintage Desk Lamp,2,382.77,236
+183,Urban Gourmet Coffee,10,672.43,230
+184,Classic Notebook,10,455.73,256
+185,Premium Car Vacuum,3,82.11,460
+186,Eco Planter,6,486.36,20
+187,Lite Car Vacuum,4,395.43,312
+188,Compact Notebook,3,688.86,198
+189,Compact Yoga Mat,7,450.42,404
+190,Compact Mixer,11,250.62,285
+191,Pro Cricket Bat,11,192.74,436
+192,Vintage Sneakers,11,253.35,298
+193,Smart Notebook,11,236.12,335
+194,Pro Sneakers,12,448.31,480
+195,Deluxe Planter,2,285.63,405
+196,Smart Yoga Mat,6,528.61,484
+197,Urban Mixer,12,486.29,216
+198,Compact Headphones,9,275.14,92
+199,Compact Car Vacuum,4,148.04,70
+200,Eco Cricket Bat,3,634.1,51
